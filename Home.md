@@ -3,3 +3,5 @@
 ## Table Of Contents
 
 1. [Installation](https://github.com/bizley/timeclock/wiki/Installation).
+
+![screen](https://bizley.github.io/timeclock/timeclock.png)
