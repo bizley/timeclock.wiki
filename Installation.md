@@ -1,5 +1,3 @@
-# Installation
-
 1. Install TimeClock using [Composer](https://getcomposer.org/):
 
        composer create-project --prefer-dist bizley/timeclock timeclock
