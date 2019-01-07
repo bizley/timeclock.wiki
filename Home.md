@@ -27,6 +27,7 @@
     3. Sessions.
     4. Overall Calendar.
 12. API.
+13. Switching Themes.
 
 ### Main Page Screen
 
