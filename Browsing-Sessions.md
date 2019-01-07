@@ -1,5 +1,3 @@
-# Browsing Sessions
-
 - Click History link at the Top Menu.
 - Current month's sessions are displayed on the list with session start and end time and duration (for ended session).
 - Total month's session hours are displayed below the sessions list.
