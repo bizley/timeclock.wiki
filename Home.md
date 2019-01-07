@@ -21,6 +21,12 @@
 8. [History](https://github.com/bizley/timeclock/wiki/History).
 9. [Calendar](https://github.com/bizley/timeclock/wiki/Calendar).
 10. [Profile](https://github.com/bizley/timeclock/wiki/Profile).
+11. Admin.
+    1. Adding First Admin.
+    2. Employees.
+    3. Sessions.
+    4. Overall Calendar.
+12. API.
 
 ### Main Page Screen
 
