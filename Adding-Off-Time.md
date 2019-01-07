@@ -1,5 +1,3 @@
-# Adding Off-Time
-
 1. Click `Add Off-Time` link in the Top Menu or yellow `Add Off-Time` button in the History section or Calendar section.
 2. Enter Start Day Year (current year is prefilled).
 3. Select Start Day Month from the dropdown list (current month is preselected).
