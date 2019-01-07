@@ -8,7 +8,7 @@
 
 ## Adding Session From Menu
 
-1. Click `Add Session` link in the Top Menu.
+1. Click `Add Session` link in the Top Menu or green `Add Session` button in the History section or Calendar section.
 2. Enter Year of the session (current year is prefilled).
 3. Select Month of the session from the dropdown list (current month is preselected).
 4. Select Day of the session from the dropdown list (current day is preselected).
