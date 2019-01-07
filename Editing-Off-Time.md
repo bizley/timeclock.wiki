@@ -1,5 +1,3 @@
-# Editing Off-Time
-
 1. Click yellow `edit` button at History section, next to the chosen off-time on the list.
 2. Edit fields of your choice.
 3. Click blue `Save` button.
