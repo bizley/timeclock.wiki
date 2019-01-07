@@ -17,5 +17,6 @@
     4. [Browsing Off-Times](https://github.com/bizley/timeclock/wiki/Browsing-Off-Times).
 5. [History](https://github.com/bizley/timeclock/wiki/History).
 6. [Calendar](https://github.com/bizley/timeclock/wiki/Calendar).
+7. [Profile](https://github.com/bizley/timeclock/wiki/Profile).
 
 [![screen](https://bizley.github.io/timeclock/timeclock.png)](https://bizley.github.io/timeclock/timeclock.png)
