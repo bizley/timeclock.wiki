@@ -1,5 +1,3 @@
-# Adding Session
-
 ## Adding Session From Main Screen
 
 1. Click green `Start Session` button.
