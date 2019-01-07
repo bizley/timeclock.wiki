@@ -6,20 +6,21 @@
 2. [Ground Rules](https://github.com/bizley/timeclock/wiki/Ground-Rules).
 3. [Registering](https://github.com/bizley/timeclock/wiki/Registering).
 4. [Signing In](https://github.com/bizley/timeclock/wiki/Signing-In).
-5. Sessions.
+5. [Password Reset](https://github.com/bizley/timeclock/wiki/Password-Reset).
+6. Sessions.
     1. [Adding Session](https://github.com/bizley/timeclock/wiki/Adding-Session).
     2. [Closing Session](https://github.com/bizley/timeclock/wiki/Closing-Session).
     3. [Editing Session](https://github.com/bizley/timeclock/wiki/Editing-Session).
     4. [Deleting Session](https://github.com/bizley/timeclock/wiki/Deleting-Session).
     5. [Browsing Sessions](https://github.com/bizley/timeclock/wiki/Browsing-Sessions).
-6. Off-Time.
+7. Off-Time.
     1. [Adding Off-Time](https://github.com/bizley/timeclock/wiki/Adding-Off-Time).
     2. [Editing Off-Time](https://github.com/bizley/timeclock/wiki/Editing-Off-Time).
     3. [Deleting Off-Time](https://github.com/bizley/timeclock/wiki/Deleting-Off-Time).
     4. [Browsing Off-Times](https://github.com/bizley/timeclock/wiki/Browsing-Off-Times).
-7. [History](https://github.com/bizley/timeclock/wiki/History).
-8. [Calendar](https://github.com/bizley/timeclock/wiki/Calendar).
-9. [Profile](https://github.com/bizley/timeclock/wiki/Profile).
+8. [History](https://github.com/bizley/timeclock/wiki/History).
+9. [Calendar](https://github.com/bizley/timeclock/wiki/Calendar).
+10. [Profile](https://github.com/bizley/timeclock/wiki/Profile).
 
 ### Main Page Screen
 
