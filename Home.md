@@ -24,7 +24,7 @@
 11. Admin.
     1. [Adding First Admin](https://github.com/bizley/timeclock/wiki/Adding-First-Admin).
     2. [Employees](https://github.com/bizley/timeclock/wiki/Employees).
-    3. Sessions.
+    3. [Sessions](https://github.com/bizley/timeclock/wiki/Sessions).
     4. Overall Calendar.
 12. API.
 13. [Switching Themes](https://github.com/bizley/timeclock/wiki/Switching-Themes).
