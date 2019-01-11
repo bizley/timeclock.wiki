@@ -27,7 +27,7 @@
     3. Sessions.
     4. Overall Calendar.
 12. API.
-13. Switching Themes.
+13. [Switching Themes](https://github.com/bizley/timeclock/wiki/Switching-Themes).
 
 ### Main Page Screen
 
