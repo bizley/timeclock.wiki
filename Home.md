@@ -23,7 +23,7 @@
 10. [Profile](https://github.com/bizley/timeclock/wiki/Profile).
 11. Admin.
     1. [Adding First Admin](https://github.com/bizley/timeclock/wiki/Adding-First-Admin).
-    2. Employees.
+    2. [Employees](https://github.com/bizley/timeclock/wiki/Employees).
     3. Sessions.
     4. Overall Calendar.
 12. API.
