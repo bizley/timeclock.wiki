@@ -1,0 +1,1 @@
+Projects page shows how many hours you have spent on each project in percentage and hours in selected month.
