@@ -27,6 +27,8 @@
     2. [Employees](https://github.com/bizley/timeclock/wiki/Employees).
     3. [Sessions](https://github.com/bizley/timeclock/wiki/Sessions).
     4. [Overall Calendar](https://github.com/bizley/timeclock/wiki/Overall-Calendar).
+    5. [Project Managing](https://github.com/bizley/timeclock/wiki/Project-Managing).
+    6. [Overall Projects](https://github.com/bizley/timeclock/wiki/Overall-Projects).
 13. [API](https://github.com/bizley/timeclock/wiki/API).
 14. [Switching Themes](https://github.com/bizley/timeclock/wiki/Switching-Themes).
 
