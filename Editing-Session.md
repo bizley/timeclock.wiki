@@ -4,8 +4,5 @@
 
 ### Validation rules
 
-- Year must be `integer` greater than `2017`.
-- Month, Day, Hour, and Minute must be a value from provided dropdown list.
-- Day must exist in selected Month.
 - Start time must be earlier than End time.
 - Session must not overlap another already ended session.
