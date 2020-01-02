@@ -64,6 +64,11 @@ Request and response examples are provided at API documentation page.
 - View Profile (GET, HEAD),
 - Update Profile (PUT, PATCH).
 
+#### /api/projects
+
+- View Project (GET, HEAD),
+- Projects Index (GET, HEAD).
+
 #### /api/key
 
 **This request does not require authentication token.**
