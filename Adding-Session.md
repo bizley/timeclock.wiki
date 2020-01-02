@@ -1,7 +1,7 @@
 ## Adding Session From Main Screen
 
 1. Click green `Start Session` button.
-2. In the pop-up window enter optional session note.
+2. In the pop-up window select optional session project and note.
 3. Click green `Confirm` button.
 
 ## Adding Session From Menu
