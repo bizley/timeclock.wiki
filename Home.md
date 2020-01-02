@@ -21,13 +21,14 @@
 8. [History](https://github.com/bizley/timeclock/wiki/History).
 9. [Calendar](https://github.com/bizley/timeclock/wiki/Calendar).
 10. [Profile](https://github.com/bizley/timeclock/wiki/Profile).
-11. Admin.
+11. [Projects](https://github.com/bizley/timeclock/wiki/Projects).
+12. Admin.
     1. [Adding First Admin](https://github.com/bizley/timeclock/wiki/Adding-First-Admin).
     2. [Employees](https://github.com/bizley/timeclock/wiki/Employees).
     3. [Sessions](https://github.com/bizley/timeclock/wiki/Sessions).
     4. [Overall Calendar](https://github.com/bizley/timeclock/wiki/Overall-Calendar).
-12. [API](https://github.com/bizley/timeclock/wiki/API).
-13. [Switching Themes](https://github.com/bizley/timeclock/wiki/Switching-Themes).
+13. [API](https://github.com/bizley/timeclock/wiki/API).
+14. [Switching Themes](https://github.com/bizley/timeclock/wiki/Switching-Themes).
 
 ### Main Page Screen
 
