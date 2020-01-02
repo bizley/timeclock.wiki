@@ -12,6 +12,11 @@ There are also 3 action button on the right side of every user row.
 
 Click this white button if you want to change role of chosen user. Notice that you can not change your own role to Employee, some other Admin needs to do that for you.
 
+## Deactivate / reactive
+
+Click this button if you want to deactivate user (or reactivate it back again). Notice that you can not change your own status, some other Admin needs to do that for you.  
+Deactivated user can not log in to the system anymore and all data related to this user is hidden in the admin section. The data is not removed though so when user is reactivated it is displayed back again.
+
 ## Send password reset link
 
 Click this yellow button if you want to send email with password reset link to chosen user. This action is there in case user is not able to reset his password [the standard way](https://github.com/bizley/timeclock/wiki/Password-Reset) on his own.
