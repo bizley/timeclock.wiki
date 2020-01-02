@@ -4,7 +4,7 @@
 - Total month's session hours are displayed below the sessions list.
 - When session is saved with a note glowing dot is displayed on the right side of it. Hovering mouse over the dot displays the note content.
 - Current month's off-times are displayed on the list (below the sessions) with off-time start and end day.
-- When off-time is saved with a note glowing dot is displayed on the right side of it. Hovering mouse over the dot displays the note content.
+- When off-time is saved with a note the note icon is displayed on the right side of it. Hovering mouse over the dot displays the note content.
 
 ## Date Filters
 
